@@ -18,7 +18,7 @@ Deep learning prototypes that segment heart structures in short-axis cardiac MRI
 
 ## Results
 
-Validation curves of the ResNet segmenter over 100 epochs. Validation Dice settles around **0.89** and IoU around **0.80**.
+Validation curves of the ResNet segmenter over 100 epochs. Validation accuracy reaches **96.2%**, Dice settles around **0.89** and IoU around **0.80**.
 
 <p align="center"><img src="docs/validation_performance.png" width="760" alt="Validation loss, accuracy, Dice and IoU per epoch"></p>
 
